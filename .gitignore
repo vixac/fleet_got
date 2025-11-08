@@ -1,0 +1,8 @@
+summoned/
+live.zip
+ignored_by_git/
+.DS_Store
+*.swp
+env/
+
+
